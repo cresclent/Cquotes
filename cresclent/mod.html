@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/themes.js"></script>
+    <script src="/webApp.js" defer></script>
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/images/favicon/android-chrome-512x512.png">
+    <link rel="manifest" href="/images/favicon/site.webmanifest">
+    <title>Cres Quotes - modscreen</title>
+</head>
+
+<body>
+    <header class="between">
+        <div class="row center">
+            <a href="/cresclent/index.html" style="display: flex; align-items: center; gap: 0.5rem; border: none">
+                <svg id="theme-icon" width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path fill="none" stroke="var(--moon-75)" stroke-width="3"
+                        d="M 70 15 A 40 40 0 1 0 70 85 A 34 34 0 0 1 70 15 Z" />
+                </svg>
+            </a>
+            <a href="/cresclent/index.html" class="btn--empty" style="padding: 0.5rem 1rem; margin-left: -40px">Home</a>
+        </div>
+        <span class="tag">mod</span>
+    </header>
+
+    <main class="container">
+        <h1 class="gradient-text center">Cresclent Quotes</h1>
+        <h2 class="center topmargin">"Because Yes" - Cresclent</h2>
+
+        <div class="card topmargin">
+            <h2>add a quote</h2>
+            <p>paste it in, credit who said it.</p>
+            <form id="quote-form" class="column topmargin">
+                <textarea id="quote-text" name="text" rows="4" placeholder="the quote…" required></textarea>
+                <input type="text" name="speaker" id="quote-speaker" placeholder="the person that said it" required />
+                <input id="quote-author" type="text" name="author"
+                    placeholder="author (optional) person that put the quote here" />
+                <button type="submit">save</button>
+            </form>
+            <div id="status" class="topmargin mono"></div>
+        </div>
+
+        <div class="card topmargin">
+            <h2>add a clip</h2>
+            <p>paste a youtube, medal or twitch link.</p>
+            <form id="clip-form" class="column topmargin">
+                <input id="clip-url" type="url" name="url" placeholder="https://youtube.com/watch?v=…" required />
+                <input id="clip-speaker" type="text" name="speaker" placeholder="the person in it" required />
+                <input id="clip-author" type="text" name="author" placeholder="author (optional)" />
+                <button type="submit">save</button>
+            </form>
+            <div id="status-clip" class="topmargin mono"></div>
+        </div>
+
+        <div class="card topmargin">
+            <h2>sort presets</h2>
+            <p>set the default order visitors see for this profile.</p>
+
+            <div class="column topmargin">
+                <div class="between">
+                    <span>quotes</span>
+                    <button type="button" id="preset-quotes-sort" class="btn--ghost">↓ Oldest First</button>
+                </div>
+                <div class="between">
+                    <span>clips</span>
+                    <button type="button" id="preset-clips-sort" class="btn--ghost">↓ Oldest First</button>
+                </div>
+            </div>
+
+            <div id="status-preset" class="topmargin mono"></div>
+        </div>
+
+        <div class="card topmargin">
+            <div class="between">
+                <h3>recent quotes</h3>
+                <div class="row center">
+                    <button type="button" id="mod-quotes-sort" class="btn--ghost">↓ Oldest First</button>
+                    <button type="button" id="refresh" class="btn--ghost">refresh</button>
+                </div>
+            </div>
+            <div id="quotes" class="column topmargin">
+                <p>loading…</p>
+            </div>
+            <div id="quotes-pager-mod" class="pager center topmargin"></div>
+        </div>
+
+        <div class="card topmargin">
+            <div class="between">
+                <h3>recent clips</h3>
+                <div class="row center">
+                    <button type="button" id="mod-clips-sort" class="btn--ghost">↓ Oldest First</button>
+                    <button type="button" id="refresh-clips" class="btn--ghost">refresh</button>
+                </div>
+            </div>
+            <div id="clips" class="column topmargin">
+                <p>loading…</p>
+            </div>
+            <div id="clips-pager-mod" class="pager center topmargin"></div>
+        </div>
+    </main>
+
+    <footer class="between">
+        <div class="row">
+            <a href="/index.html" style="margin-left: 20px;">made by cresclent</a>
+            <br>
+            <a href="https://discord.gg/JZC8rgUHMf">DISCORD!</a>
+        </div>
+        <a href="/index.html" style="border:none;">
+            <svg id="theme-icon-footer" width="50px" height="50px" viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg" style="margin-left: -20px;">
+                <path fill="none" stroke="var(--moon-75)" stroke-width="3"
+                    d="M 70 15 A 40 40 0 1 0 70 85 A 34 34 0 0 1 70 15 Z" />
+            </svg>
+        </a>
+        <a href="https://drive.google.com/file/d/1yN-4lTM_ea2rHc9hyktg6qSRe2LpdI3H/view?usp=sharing"
+            style="margin-right: 20px;">Tutorial</a>
+    </footer>
+</body>
+
+</html>
