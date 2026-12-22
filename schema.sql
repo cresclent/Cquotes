@@ -1,3 +1,4 @@
+#kinda old will update with the new stuff later
 CREATE TABLE IF NOT EXISTS quotes (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   profile TEXT NOT NULL,
