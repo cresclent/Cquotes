@@ -1,0 +1,40 @@
+Copyright (c) 2026 Cresclent
+
+Permission is hereby granted to view the source code of this website
+(Cquotes.pages.dev) and its associated repository
+(github.com/cresclent/Cquotes) solely for educational, evaluation,
+and review purposes.
+
+HOSTING RESTRICTION
+Hosting, deploying, or serving this website (in whole or in part) is
+permitted ONLY on platforms and domains explicitly approved in writing
+by the copyright holder. As of the date of this license, the ONLY
+approved hosting location is:
+
+    - Cquotes.pages.dev (Cloudflare Pages)
+
+Any hosting on any other platform, domain, subdomain, mirror, or
+environment is strictly prohibited unless prior written permission has
+been granted by the copyright holder. Approval for one platform or
+domain does not imply approval for any other.
+
+You are strictly prohibited from:
+1. Copying, modifying, altering, or creating derivative works of this
+   website's code, content, or design.
+2. Hosting, deploying, or serving this website or any portion of it on
+   any platform, server, or cloud provider NOT explicitly approved
+   above (including but not limited to Vercel, Netlify, GitHub Pages,
+   AWS, Railway, Heroku, or any VPS).
+3. Publishing, redistributing, or making this website or its code
+   publicly accessible through any domain, subdomain, or mirror other
+   than the approved location(s) listed above.
+4. Selling, renting, leasing, sublicensing, or distributing this
+   software or any derivative of it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
